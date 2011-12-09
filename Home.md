@@ -19,4 +19,4 @@ New releases are done using [[Sonatype Maven repository | http://oss.sonatype.or
 
 Here are quick links to the central Maven repository for manual downloading:
 
-* 0.0.0: [[jar | http://repo1.maven.org/maven2/com/fasterxml/jackson-dataformat-csv/0.5.0/jackson-dataformat-csv-0.5.0.jar]]
+* 0.5.0: [[jar | http://repo1.maven.org/maven2/com/fasterxml/jackson-dataformat-csv/0.5.0/jackson-dataformat-csv-0.5.0.jar]]
