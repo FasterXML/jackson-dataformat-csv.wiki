@@ -8,6 +8,10 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 * 2.0.x: [[JavaDoc | http://FasterXML.github.com/jackson-dataformat-csv/javadoc/2.0.0/]]
 
+External:
+
+* [CSV with Jackson 2.0](http://www.cowtowncoder.com/blog/archives/2012/03/entry_468.html)
+
 ## Artifacts
 
 Most commonly artifacts are accessed using Maven, via Maven 2 repositories.
