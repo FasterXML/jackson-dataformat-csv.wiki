@@ -6,12 +6,12 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ## Documentation
 
-Javadocs:
+### Javadocs for 2.x:
 
 * [[2.1 | http://FasterXML.github.com/jackson-dataformat-csv/javadoc/2.1.0/]]
 * [[2.0 | http://FasterXML.github.com/jackson-dataformat-csv/javadoc/2.0.4/]]
 
-External:
+### External
 
 * [CSV with Jackson 2.0](http://www.cowtowncoder.com/blog/archives/2012/03/entry_468.html)
 
