@@ -6,7 +6,10 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ## Documentation
 
-* 2.0.x: [[JavaDoc | http://FasterXML.github.com/jackson-dataformat-csv/javadoc/2.0.4/]]
+Javadocs:
+
+* [[2.1 | http://FasterXML.github.com/jackson-dataformat-csv/javadoc/2.1.0/]]
+* [[2.0 | http://FasterXML.github.com/jackson-dataformat-csv/javadoc/2.0.4/]]
 
 External:
 
@@ -24,3 +27,11 @@ New releases are done using [[Sonatype Maven repository | http://oss.sonatype.or
 Here are quick links to the central Maven repository for manual downloading:
 
 * 2.0.x: [[jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-csv/2.0.4/jackson-dataformat-csv-2.0.4.jar]]
+
+Snapshots are available from Sonatype Snapshot repository:
+
+    <snapshotRepository>
+      <id>sonatype-nexus-snapshots</id>
+      <name>Sonatype Nexus Snapshots</name>
+      <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+    </snapshotRepository>
