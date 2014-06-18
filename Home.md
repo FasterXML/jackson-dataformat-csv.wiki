@@ -29,7 +29,7 @@ New releases are done using [[Sonatype Maven repository | http://oss.sonatype.or
 
 Here are quick links to the central Maven repository for manual downloading:
 
-* 2.4: [[2.4.0 | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-csv/2.4.0/jackson-dataformat-csv-2.4.0.jar]]
+* 2.4: [[2.4.1 | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-csv/2.4.1/jackson-dataformat-csv-2.4.1.jar]] (17-Jun-2014)
 * 2.3: [[2.3.2 | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-csv/2.3.2/jackson-dataformat-csv-2.3.2.jar]]
 * 2.2: [[2.2.3 | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-csv/2.2.3/jackson-dataformat-csv-2.2.3.jar]]
 * 2.1: [[2.1.4 | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-csv/2.1.4/jackson-dataformat-csv-2.1.4.jar]]
