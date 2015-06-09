@@ -23,6 +23,8 @@ There are 3 ways to construct a `CsvSchema` instance with column mapping definit
 
 ### Columns names from CSV header (first row)
 
+Note: this considered a "simple" encoding feature.
+
 (TO BE WRITTEN)
 
 ### "Unmapped" (no columns)
@@ -55,6 +57,22 @@ while (it.hasNextValue()) {
 Note that when using "unmapped" schema, content must be read as arrays/Lists of String or `java.lang.Object`s (`String[]`, `List<String>` etc); no other types are accepted
 
 ## Encoding properties
+
+Following encoding/decoding properties are currently (2.6) defined:
+
+* On/off encoding features:
+    * Use header? (default: disabled)
+    * Comments allowed? (default: disabled)
+    * Skip data row? (default: disabled)
+* Column separator (default: comma, ",")
+    * Must be defined, can not be disablde
+* Array element separator (default: semicolon, ";")
+    * Optional, may be disabled
+* Quote char (default: double quote, '"')
+    * Optional, may be disabled
+* Escape char (default: not enabled)
+    * Optional, may be disabled
+* Null value (default: empty String, "")
 
 TO BE COMPLETED
 
