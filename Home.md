@@ -8,6 +8,10 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadocs for 2.x:
 
+* [[2.9 (pr1) | http://FasterXML.github.com/jackson-dataformat-csv/javadoc/2.9.pr1/]]
+* [[2.8 | http://FasterXML.github.com/jackson-dataformat-csv/javadoc/2.8/]]
+* [[2.7 | http://FasterXML.github.com/jackson-dataformat-csv/javadoc/2.7/]]
+* [[2.6 | http://FasterXML.github.com/jackson-dataformat-csv/javadoc/2.8/]]
 * [[2.5 | http://FasterXML.github.com/jackson-dataformat-csv/javadoc/2.5/]]
 * [[2.4 | http://FasterXML.github.com/jackson-dataformat-csv/javadoc/2.4.0/]]
 * [[2.3 | http://FasterXML.github.com/jackson-dataformat-csv/javadoc/2.3.0/]]
@@ -30,6 +34,7 @@ New releases are done using [[Sonatype Maven repository | http://oss.sonatype.or
 
 Here are quick links to the central Maven repository for manual downloading:
 
+* 2.8: [[2.8.7 | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-csv/2.8.7/jackson-dataformat-csv-2.8.7jar]]
 * 2.4: [[2.4.1 | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-csv/2.4.1/jackson-dataformat-csv-2.4.1.jar]] (17-Jun-2014)
 * 2.3: [[2.3.4 | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-csv/2.3.4/jackson-dataformat-csv-2.3.4.jar]] (17-Jul-2014)
 * 2.2: [[2.2.3 | http://repo1.maven.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-csv/2.2.3/jackson-dataformat-csv-2.2.3.jar]]
