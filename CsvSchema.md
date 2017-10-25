@@ -54,6 +54,15 @@ while (it.hasNextValue()) {
   String[] row = it.nextValue();
 ```
 
+If you want to over-ride options on the schema (like field / column separator), you need to do this:
+
+```java
+CsvMapper mapper = new CsvMapper();
+CsvSchema  schema = mapper.schemaFor(String[].class).withColumnSeparator('\t');
+ObjectReader reader = mapper.readerFor(String[].class).with(schema);
+MappingIterator<String[]> it = reader.readValues(csvSource);
+```
+
 Note that when using "unmapped" schema, content must be read as arrays/Lists of String or `java.lang.Object`s (`String[]`, `List<String>` etc); no other types are accepted
 
 ## Encoding properties
@@ -75,5 +84,4 @@ Following encoding/decoding properties are currently (2.6) defined:
 * Null value (default: empty String, "")
 
 TO BE COMPLETED
-
 
